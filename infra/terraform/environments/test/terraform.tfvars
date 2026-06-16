@@ -1,0 +1,1 @@
+ami_image = "ami-0e207c18bb303cc68"
